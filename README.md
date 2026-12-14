@@ -1,28 +1,128 @@
-<h1 align="center">Hi 👋, I'm Mir Tasleem</h1>
-<h3 align="center">A passionate frontend developer from India and an Machine Learning Enthusiast</h3>
+# Hi 👋, I'm Mir Tasleem
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mir-tasleem&label=Profile%20views&color=0e75b6&style=flat" alt="mir-tasleem" /> </p>
+\<h3 align="center">Software Engineer | Backend Developer | AI Engineer\</h3>
 
-<p align="left"> <a href="https://twitter.com/tasleem_mir_" target="blank"><img src="https://img.shields.io/twitter/follow/tasleem_mir_?logo=twitter&style=for-the-badge" alt="tasleem_mir_" /></a> </p>
+\<p align="center">
+&#x20; Building scalable backend systems and intelligent AI-powered applications.
+\</p>
 
-- 🔭 I’m currently working on **Koshur Scientist Web App**
+\<p align="left">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=mir-tasleem&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=mir-tasleem\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="mir-tasleem" />
+\</p>
 
-- 💬 Ask me about **HTML,CSS,JAVASCRIPT,REACT,PYTHON,MACHINE LEARNING**
+## 🚀 About Me
 
-- 📫 How to reach me **mirtasleem1234@gmail.com**
+- 💻 Software Engineer at **Exalt Technologies**.
+- 🤖 AI Lead Engineer at **Koshur Scientist**, an EdTech platform focused on adaptive and personalized K-12 learning.
+- 🔭 Currently building AI-powered applications, intelligent support systems, and scalable backend services.
+- 🧠 Interested in **Artificial Intelligence, Generative AI, LLMs, RAG, and Agentic AI**.
+- ⚙️ Passionate about backend engineering, distributed systems, microservices, and cloud-native technologies.
+- 🌱 Continuously exploring the intersection of Software Engineering and AI.
+- 💬 Ask me about **Java, Spring Boot, Python, FastAPI, Backend Development, RAG, LangChain, LangGraph, and Kubernetes**.
+- 📫 Reach me at [**mirtasleem1234@gmail.com**](mailto\:mirtasleem1234@gmail.com).
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/tasleem_mir_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="tasleem_mir_" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mir tasleem" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mir tasleem" height="30" width="40" /></a>
-<a href="https://instagram.com/tasleem_mir_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="tasleem_mir_" height="30" width="40" /></a>
-</p>
+## 🛠️ Tech Stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+### Languages
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mir-tasleem&show_icons=true&locale=en&layout=compact" alt="mir-tasleem" /></p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,ts,cpp,c](https://skillicons.dev/icons?i=java,python,js,ts,cpp,c)" />
+\</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mir-tasleem&show_icons=true&locale=en" alt="mir-tasleem" /></p>
+### Backend Development
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mir-tasleem&" alt="mir-tasleem" /></p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,fastapi,nodejs,nestjs](https://skillicons.dev/icons?i=spring,fastapi,nodejs,nestjs)" />
+\</p>
+
+### Frontend Development
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,redux](https://skillicons.dev/icons?i=react,nextjs,html,css,redux)" />
+\</p>
+
+### AI & Machine Learning
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow](https://skillicons.dev/icons?i=pytorch,tensorflow)" />
+\</p>
+
+**AI Technologies & Frameworks:**
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain & LangGraph
+- Vector Databases & Semantic Search
+- Sentence Transformers & Embeddings
+- AI Agents & Workflow Orchestration
+- Adaptive Learning Systems
+
+### Databases & Infrastructure
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,docker,kubernetes,aws,linux,git,github](https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,docker,kubernetes,aws,linux,git,github)" />
+\</p>
+
+**Additional Technologies:**
+
+- Prisma & SQLAlchemy
+- Pinecone
+- REST APIs & WebSockets
+- Microservices & Istio
+- CI/CD & Containerization
+
+## 🔥 Featured Projects
+
+### 🤖 AI Technical Support Bot
+
+An AI-powered technical support assistant built to help employees troubleshoot technical issues through Slack.
+
+**Tech:** Python, FastAPI, Slack Bolt, LangChain, LangGraph, Claude, PostgreSQL, Pinecone, Microsoft Graph API.
+
+**Key Features:**
+
+- Context-aware conversations with persistent PostgreSQL-backed memory.
+- RAG-based knowledge retrieval and grounded answers.
+- Document ingestion, chunking, embedding generation, and semantic search.
+- Intelligent issue classification and escalation workflows.
+- Automated support ticket management and email notifications.
+
+### 🎓 Koshur Scientist
+
+An EdTech platform focused on personalized and adaptive K-12 learning experiences.
+
+**Tech:** NestJS, Next.js, PostgreSQL, Prisma, Redis, Python, FastAPI, Pinecone.
+
+**Key Features:**
+
+- Adaptive learning and personalized recommendations.
+- Student progress and mastery tracking.
+- Intelligent quiz and assessment generation.
+- Learning analytics and knowledge-based recommendations.
+- AI-powered educational experiences.
+
+## 📊 GitHub Statistics
+
+\<p>   \<img align="left" src="[https://github-readme-stats.vercel.app/api/top-langs?username=mir-tasleem&show_icons=true&locale=en&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs?username=mir-tasleem\&show_icons=true\&locale=en\&layout=compact\&theme=tokyonight)" alt="mir-tasleem" /> \</p>
+
+\<p>   \<img align="center" src="[https://github-readme-stats.vercel.app/api?username=mir-tasleem&show_icons=true&locale=en&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=mir-tasleem\&show_icons=true\&locale=en\&theme=tokyonight)" alt="mir-tasleem" /> \</p>
+
+\<p>   \<img align="center" src="[https://github-readme-streak-stats.herokuapp.com/?user=mir-tasleem&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=mir-tasleem\&theme=tokyonight)" alt="mir-tasleem" /> \</p>
+
+## 🤝 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://twitter.com/tasleem_mir\_](https://twitter.com/tasleem_mir_)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge\&logo=twitter\&logoColor=white)" alt="Twitter" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/mir%20tasleem](https://linkedin.com/in/mir%20tasleem)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/tasleem_mir\_](https://instagram.com/tasleem_mir_)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">   \<i>"Engineering scalable systems. Building intelligent solutions. Learning continuously."\</i> \</p>
