@@ -6,24 +6,24 @@
 &#x20; Building scalable backend systems and intelligent AI-powered applications.
 \</p>
 
-\<p align="left">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=mir-tasleem&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=mir-tasleem\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="mir-tasleem" />
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=mir-tasleem&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=mir-tasleem\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="Profile Views" />
 \</p>
 
 ## 🚀 About Me
 
 - 💻 Software Engineer at **Exalt Technologies**.
-- 🤖 AI Lead Engineer at **Koshur Scientist**, an EdTech platform focused on adaptive and personalized K-12 learning.
-- 🔭 Currently building AI-powered applications, intelligent support systems, and scalable backend services.
-- 🧠 Interested in **Artificial Intelligence, Generative AI, LLMs, RAG, and Agentic AI**.
-- ⚙️ Passionate about backend engineering, distributed systems, microservices, and cloud-native technologies.
-- 🌱 Continuously exploring the intersection of Software Engineering and AI.
-- 💬 Ask me about **Java, Spring Boot, Python, FastAPI, Backend Development, RAG, LangChain, LangGraph, and Kubernetes**.
-- 📫 Reach me at [**mirtasleem1234@gmail.com**](mailto\:mirtasleem1234@gmail.com).
+- 🤖 AI Lead Engineer at **Koshur Scientist** — building an adaptive and personalized K-12 learning platform.
+- 🔭 Building AI-powered applications, intelligent support systems, and scalable backend services.
+- 🧠 Exploring Generative AI, LLMs, RAG, AI Agents, and Machine Learning.
+- ⚙️ Interested in backend engineering, distributed systems, microservices, and cloud-native technologies.
+- 🌱 Continuously learning and building at the intersection of Software Engineering and AI.
+- 💬 Ask me about **Java, Spring Boot, Python, FastAPI, RAG, LangChain, LangGraph, and Kubernetes**.
+- 📫 Email: [**mirtasleem1234@gmail.com**](mailto\:mirtasleem1234@gmail.com)
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
 
 \<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,ts,cpp,c](https://skillicons.dev/icons?i=java,python,js,ts,cpp,c)" />
@@ -47,8 +47,6 @@
 &#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow](https://skillicons.dev/icons?i=pytorch,tensorflow)" />
 \</p>
 
-**AI Technologies & Frameworks:**
-
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - LangChain & LangGraph
@@ -57,13 +55,11 @@
 - AI Agents & Workflow Orchestration
 - Adaptive Learning Systems
 
-### Databases & Infrastructure
+### Databases & DevOps
 
 \<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,docker,kubernetes,aws,linux,git,github](https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,docker,kubernetes,aws,linux,git,github)" />
 \</p>
-
-**Additional Technologies:**
 
 - Prisma & SQLAlchemy
 - Pinecone
@@ -75,25 +71,25 @@
 
 ### 🤖 AI Technical Support Bot
 
-An AI-powered technical support assistant built to help employees troubleshoot technical issues through Slack.
+An AI-powered technical support assistant that helps employees troubleshoot technical issues through Slack.
 
-**Tech:** Python, FastAPI, Slack Bolt, LangChain, LangGraph, Claude, PostgreSQL, Pinecone, Microsoft Graph API.
+**Technologies:** Python, FastAPI, Slack Bolt, LangChain, LangGraph, Claude, PostgreSQL, Pinecone, Microsoft Graph API.
 
-**Key Features:**
+**Highlights:**
 
 - Context-aware conversations with persistent PostgreSQL-backed memory.
-- RAG-based knowledge retrieval and grounded answers.
-- Document ingestion, chunking, embedding generation, and semantic search.
+- RAG-based knowledge retrieval and grounded AI responses.
+- Document ingestion, chunking, embeddings, and semantic search.
 - Intelligent issue classification and escalation workflows.
 - Automated support ticket management and email notifications.
 
 ### 🎓 Koshur Scientist
 
-An EdTech platform focused on personalized and adaptive K-12 learning experiences.
+An EdTech platform focused on adaptive and personalized K-12 learning experiences.
 
-**Tech:** NestJS, Next.js, PostgreSQL, Prisma, Redis, Python, FastAPI, Pinecone.
+**Technologies:** NestJS, Next.js, PostgreSQL, Prisma, Redis, Python, FastAPI, Pinecone.
 
-**Key Features:**
+**Highlights:**
 
 - Adaptive learning and personalized recommendations.
 - Student progress and mastery tracking.
@@ -103,26 +99,18 @@ An EdTech platform focused on personalized and adaptive K-12 learning experience
 
 ## 📊 GitHub Statistics
 
-\<p>   \<img align="left" src="[https://github-readme-stats.vercel.app/api/top-langs?username=mir-tasleem&show_icons=true&locale=en&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs?username=mir-tasleem\&show_icons=true\&locale=en\&layout=compact\&theme=tokyonight)" alt="mir-tasleem" /> \</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=mir-tasleem&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mir-tasleem\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" /> \</p>
 
-\<p>   \<img align="center" src="[https://github-readme-stats.vercel.app/api?username=mir-tasleem&show_icons=true&locale=en&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=mir-tasleem\&show_icons=true\&locale=en\&theme=tokyonight)" alt="mir-tasleem" /> \</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mir-tasleem&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mir-tasleem\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
 
-\<p>   \<img align="center" src="[https://github-readme-streak-stats.herokuapp.com/?user=mir-tasleem&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=mir-tasleem\&theme=tokyonight)" alt="mir-tasleem" /> \</p>
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=mir-tasleem&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=mir-tasleem\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://twitter.com/tasleem_mir\_](https://twitter.com/tasleem_mir_)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge\&logo=twitter\&logoColor=white)" alt="Twitter" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/mir%20tasleem](https://linkedin.com/in/mir%20tasleem)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/tasleem_mir\_](https://instagram.com/tasleem_mir_)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://twitter.com/tasleem_mir\_](https://twitter.com/tasleem_mir_)" target="\_blank">     \<img src="[https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge\&logo=twitter\&logoColor=white)" alt="Twitter" />   \</a>   \<a href="[https://linkedin.com/in/mir-tasleem](https://linkedin.com/in/mir-tasleem)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://instagram.com/tasleem_mir\_](https://instagram.com/tasleem_mir_)" target="\_blank">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />   \</a> \</p>
 
 ---
 
-\<p align="center">   \<i>"Engineering scalable systems. Building intelligent solutions. Learning continuously."\</i> \</p>
+\<p align="center">
+&#x20; \<i>Engineering scalable systems. Building intelligent solutions. Learning continuously.\</i>
+\</p>
